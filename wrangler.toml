@@ -12,7 +12,6 @@ enabled = true
 invocation_logs = true
 persist = true
 
-# ...
+
 [vars]
-WEBAPP_URL = "http://example.com"
-# ...
+WEBAPP_URL = "https://plainlyai-studio-api.tonyaihub.workers.dev"
