@@ -2,7 +2,7 @@ name = "plainlyai-studio-api"
 main = "src/index.ts"
 compatibility_date = "2025-01-01"
 
+
 [[d1_databases]]
 binding = "DB"
-database_name = "plainlyai-db"
-database_id = "PASTE_YOUR_D1_DATABASE_ID"
+database_id = "5115fbc1-d111-4f57-8b6f-e95aa7b646f3"
