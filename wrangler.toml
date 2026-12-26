@@ -14,4 +14,4 @@ persist = true
 
 
 [vars]
-WEBAPP_URL = "https://plainlyai-studio-api.tonyaihub.workers.dev"
+WEBAPP_URL = "https://plainlyai-studio-api.tonyaihub.workers.dev" 
