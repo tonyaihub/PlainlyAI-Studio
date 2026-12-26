@@ -7,10 +7,7 @@ compatibility_date = "2025-01-01"
 binding = "DB"
 database_id = "5115fbc1-d111-4f57-8b6f-e95aa7b646f3"
 
-[observability.logs]
-enabled = true
-invocation_logs = true
-persist = true
+
 
 
 [vars]
