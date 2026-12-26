@@ -11,3 +11,8 @@ database_id = "5115fbc1-d111-4f57-8b6f-e95aa7b646f3"
 enabled = true
 invocation_logs = true
 persist = true
+
+# ...
+[vars]
+WEBAPP_URL = "http://example.com"
+# ...
